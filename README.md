@@ -13,6 +13,7 @@ For my contributions to the developer community, I was honored by being given th
 ____
 
 ### 📝 Recent Articles
+- [AI Loop Engineering: Four Loops From a GitHub Issue to a Merged Feature](https://loiane.com/2026/08/ai-loop-engineering-github-pr-claude-code/)
 - [Mutation Testing for Angular with Stryker: When 100% Coverage Still Tests Nothing](https://loiane.com/2026/08/mutation-testing-angular-stryker/)
 - [Contract Testing for Spring Boot and Angular: Catch Frontend-Backend Drift Before Production](https://loiane.com/2026/07/contract-testing-spring-boot-angular/)
 - [Architecture Testing for Java with ArchUnit: Stop Trusting Your Diagram, Start Testing It](https://loiane.com/2026/07/architecture-testing-java-archunit/)
@@ -37,6 +38,10 @@ ____
 - Angular Course 11: [Passing Data to Child Components with input()](https://youtu.be/G0UuqN4o3rI)
 - Angular Course 12: [Conditional Rendering with @if and @else](https://youtu.be/p6YQWZF25rY)
 - Angular Course 13: [Writable Signals for Search State](https://youtu.be/O-Fkq-cLDd8)
+- Angular Course 14: [Filtering Products with Computed Signals](https://youtu.be/1NitEiNxkuI)
+- Angular Course 15: [Add to Cart with output()](https://youtu.be/GoIOT2UFWq4)
+- Angular Course 16: [Creating a Cart Service](https://youtu.be/Y5Wpn_0antU)
+- Angular Course 17: [Cart Badge with Computed Signals](https://youtu.be/qrX8H5TVbFc)
 
 ____
 
@@ -77,4 +82,3 @@ Tools:
 IDEs:
 ![IntelliJ](https://img.shields.io/badge/-IntelliJ%20IDEA-black?style=flat-square&logo=intellij-idea&logoColor=white)
 ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
