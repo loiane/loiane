@@ -13,6 +13,7 @@ For my contributions to the developer community, I was honored by being given th
 ____
 
 ### 📝 Recent Articles
+- [An AI Teammate for the Backlog: Building a Software Maintenance Factory](https://loiane.com/2026/12/ai-software-factory-small-task-lanes/)
 - [AI Loop Engineering: Four Loops From a GitHub Issue to a Merged Feature](https://loiane.com/2026/08/ai-loop-engineering-github-pr-claude-code/)
 - [Mutation Testing for Angular with Stryker: When 100% Coverage Still Tests Nothing](https://loiane.com/2026/08/mutation-testing-angular-stryker/)
 - [Contract Testing for Spring Boot and Angular: Catch Frontend-Backend Drift Before Production](https://loiane.com/2026/07/contract-testing-spring-boot-angular/)
